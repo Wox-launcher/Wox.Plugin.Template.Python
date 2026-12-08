@@ -19,7 +19,7 @@ make package  # Create a .wox package in the project directory
 make sync-skills  # Replace the bundled skills with the latest versions from Wox
 ```
 
-`plugin.json` contains a JSON array placeholder until `make init` or the Wox scaffolder replaces it. After initialization, edit `src/main.py` to implement your plugin. Double-click the resulting `.wox` file to install it in Wox.
+`plugin.json` contains a JSON array placeholder until `make init` or the Wox scaffolder replaces it. After initialization, edit `src/main.py` to implement your plugin (including `identity_key`, `QueryResultRestore`, and `restore_query_result` for durable restorable results). Double-click the resulting `.wox` file to install it in Wox.
 
 ## Install
 
